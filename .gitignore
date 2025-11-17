@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+*.egg-info/
+dist/
+build/
+.env
+*.db
+*.sqlite
+.DS_Store
+# Cobertura de testes
+.coverage
+htmlcov/
+.pytest_cache/
+*.cover
+.hypothesis/
+
